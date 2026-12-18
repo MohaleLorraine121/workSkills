@@ -1,61 +1,162 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Workplace Skills Development | Learn. Grow. Succeed.</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebMax — Skills Development</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header class="nav"><div class="wrap nav-in"><a class="logo" href="#"><span class="logo-badge">W</span> Workplace <b>Skills Development</b></a>
-<nav><a href="#about">About</a><a href="#courses">Courses</a><a href="#how">How It Works</a><a href="#contact">Contact</a></nav>
-<button class="btn btn-dark" onclick="openLogin()">Sign In →</button></div></header>
 
-<section class="hero"><div class="wrap hero-grid">
-<div><span class="pill">✦ SAQA Aligned • SETA Accredited • 100% Workplace Ready</span>
-<h1>Learn Skills.<br><span>Grow Your Career.</span><br>Change Your Future.</h1>
-<p>Workplace Skills Development empowers learners, facilitators, assessors and managers with real, job-ready skills — from communication and computer literacy to health & safety and customer service.</p>
-<div class="hero-btns"><button class="btn btn-primary" onclick="openRegister()">Apply Now — It's Free →</button><button class="btn btn-ghost" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Explore Courses</button></div>
-<div class="stats"><div><b>2,400+</b><span>Learners Trained</span></div><div><b>96%</b><span>Pass Rate</span></div><div><b>18</b><span>Courses</span></div><div><b>87%</b><span>Placed in Jobs</span></div></div>
+<!-- TOP NAV - CLEAR DIRECTION -->
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo">🎓 <b>webmax</b> <span>SKILLS DEVELOPMENT</span></div>
+    <nav>
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('courses')">Courses</a>
+      <a href="#" onclick="showPage('how')">How It Works</a>
+      <a href="#" onclick="showPage('about')">About</a>
+    </nav>
+    <div>
+      <button class="btn-ghost" onclick="openLogin()">Sign In</button>
+      <button class="btn-primary" onclick="openRegister()">Get Started →</button>
+    </div>
+  </div>
+</header>
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+  <section class="hero-home">
+    <div class="hero-text">
+      <span class="pill">✦ TRUSTED BY 500+ LEARNERS IN GAUTENG</span>
+      <h1>Learn a skill.<br>Get a job.<br><span>Build your future.</span></h1>
+      <p>WebMax helps you learn Software Development, Technical Support and Computer Skills — with real facilitators, real certificates, and real jobs after.</p>
+      <div class="hero-btns">
+        <button class="btn-primary big" onclick="openRegister()">Apply Now — It's Free →</button>
+        <button class="btn-white big" onclick="showPage('courses')">Browse Courses</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>500+</b><span>Learners</span></div>
+        <div><b>87%</b><span>Get Jobs</span></div>
+        <div><b>4.9 ★</b><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-top">🎓 Your Next Step</div>
+      <h3>SOFTWARE DEVELOPMENT</h3>
+      <p>12 Months • Pretoria • Certificate Included</p>
+      <div class="progress"><i style="width:78%"></i></div>
+      <p><small>124 learners already enrolled</small></p>
+      <button class="btn-primary full" onclick="openRegister()">Enroll In This Course →</button>
+      
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center">Choose your path</h2>
+    <p class="center muted">Pick one. Apply. Get accepted. Start learning.</p>
+    <div id="courseList" class="cards"></div>
+  </section>
+
+  <section class="how">
+    <h2 class="center">How it works — 3 simple steps</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Apply</h3><p>Fill in your name, email and course. Takes 2 minutes.</p></div>
+      <div class="step"><div class="num">2</div><h3>Get Accepted</h3><p>Admin checks your application and accepts you.</p></div>
+      <div class="step"><div class="num">3</div><h3>Learn & Get Certified</h3><p>Create your password, login, learn, submit POEs and get your certificate.</p></div>
+    </div>
+    <div class="center"><button class="btn-primary big" onclick="openRegister()">Start Step 1 — Apply Now →</button></div>
+  </section>
+
+  <section class="section">
+    <div class="cta">
+      <div><h2>Not sure which course is for you?</h2><p>Talk to our team. We will help you choose the right one for your future job.</p></div>
+      <button class="btn-white" onclick="alert('WhatsApp us: 012 000 0000\nEmail: info@webmax.co.za')">Contact Us →</button>
+    </div>
+  </section>
 </div>
-<div class="hero-card">
-<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=80" alt="Learners working together">
-<div class="hero-card-inner"><div class="live"><span class="dot"></span> LIVE • 1,248 learners online today</div>
-<h3>Your Dashboard, Your Journey</h3><p>Sign in as Learner, Facilitator, Assessor, Coordinator, Manager or Admin — everyone gets their own workspace.</p>
-<div class="role-chips"><span>Learner</span><span>Facilitator</span><span>Assessor</span><span>Coordinator</span><span>Manager</span><span>Admin</span></div>
-<button class="btn btn-primary full" onclick="openLogin()">Sign In By Your Role →</button>
-<small>Demo password for all accounts: <b>123456</b></small></div></div>
-</div></section>
 
-<section id="about" class="section"><div class="wrap"><span class="eyebrow">ABOUT US</span><h2>We Build People Who Build Workplaces</h2>
-<div class="about-grid"><p>Workplace Skills Development (WSD) is a skills development provider in South Africa helping unemployed youth, employed staff and businesses gain accredited, practical skills. We don't just teach theory — we prepare you for real work, real interviews and real promotions.</p>
-<div class="about-cards"><div class="mini"><b>🎯 Our Mission</b><p>To make every learner employable, confident and workplace-ready.</p></div><div class="mini"><b>👁️ Our Vision</b><p>A South Africa where no one is left behind because of lack of skills.</p></div><div class="mini"><b>💛 Our Values</b><p>Excellence • Ubuntu • Accountability • Growth</p></div></div></div>
-<div class="values"><div><span>✓</span><b>Accredited</b><p>SETA aligned programmes</p></div><div><span>✓</span><b>Job Focused</b><p>CV, interview & placement support</p></div><div><span>✓</span><b>Flexible</b><p>Online, in-person & workplace learning</p></div><div><span>✓</span><b>Supportive</b><p>Mentors, facilitators & coordinators</p></div></div></div></section>
+<!-- COURSES PAGE -->
+<div id="page-courses" class="page">
+  <section class="section">
+    <h1>All Courses</h1>
+    <p class="muted">All courses include facilitator, lessons, POEs and certificate.</p>
+    <div id="courseList2" class="cards"></div>
+  </section>
+</div>
 
-<section id="courses" class="section grey"><div class="wrap"><span class="eyebrow">OUR COURSES</span><h2>Choose Your Path</h2><p class="sub">All courses include a certificate, practical assessments and workplace placement support.</p><div id="courseList" class="course-grid"></div></div></section>
+<!-- HOW IT WORKS PAGE -->
+<div id="page-how" class="page">
+  <section class="section">
+    <h1>How WebMax Works</h1>
+    <div class="timeline">
+      <p><b>Step 1 — Learner Applies:</b> Learner signs up as Learner.</p>
+      <p><b>Step 2 — Admin Accepts:</b> Admin clicks Accept in Enrolments.</p>
+      <p><b>Step 3 — Learner Creates Password:</b> Learner clicks Create My Password on login.</p>
+      <p><b>Step 4 — Learner Learns:</b> Facilitator uploads lessons, marks attendance.</p>
+      <p><b>Step 5 — Assessor Grades:</b> Assessor grades POEs, gives feedback.</p>
+      <p><b>Step 6 — Certificate:</b> Learner downloads certificate at 80% progress.</p>
+    </div>
+    <button class="btn-primary" onclick="openRegister()">Apply Now →</button>
+  </section>
+</div>
 
-<section id="how" class="section"><div class="wrap"><span class="eyebrow">HOW IT WORKS</span><h2>From Sign-Up to Job in 4 Steps</h2>
-<div class="steps"><div><span>1</span><b>Sign Up By Role</b><p>Create your account as a Learner, Facilitator, Assessor, Coordinator, Manager or Admin.</p></div><div><span>2</span><b>Learn & Practice</b><p>Attend classes, complete tasks and build your Portfolio of Evidence.</p></div><div><span>3</span><b>Get Assessed</b><p>Your assessor marks your work and gives feedback.</p></div><div><span>4</span><b>Get Certified & Placed</b><p>Receive your certificate and get help finding work.</p></div></div></div></section>
+<!-- ABOUT PAGE -->
+<div id="page-about" class="page">
+  <section class="section">
+    <h1>About WebMax</h1>
+    <p>WebMax Skills Development is based in Pretoria, Gauteng. We train young people for real jobs in IT, Technical Support and Business.</p>
+    <p><b>📍</b> Cape Town,South Africa<br><b>📧</b> info@webmax.co.za<br><b>📞</b> 012 000 0000</p>
+  </section>
+</div>
 
-<section class="cta"><div class="wrap"><h2>Ready to Start Your Skills Journey?</h2><p>Join 2,400+ learners already building their future with us.</p><button class="btn btn-white" onclick="openRegister()">Create Free Account →</button></div></section>
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal('loginModal')">×</button>
+    <h2>Welcome back 👋</h2>
+    <p class="muted">Sign in to your workspace</p>
+    <label>Email / Username</label><input id="loginUsername" placeholder="e.g. admin@webmax.co.za">
+    <label>Password</label><input id="loginPass" type="password" placeholder="••••••">
+    <label>I am a...</label>
+    <select id="loginRole">
+      <option value="learner">Learner</option>
+      <option value="admin">Admin</option>
+      <option value="facility">Facilitator</option>
+      <option value="coordinator">Coordinator</option>
+      <option value="manager">Manager</option>
+      <option value="assessor">Assessor</option>
+    </select>
+    <p id="loginError" class="err"></p>
+    <button class="btn-primary full" onclick="doLogin()">Sign In →</button>
+    <p class="center small">Learner accepted but no password? <a href="#" onclick="createLearnerPassword()">Create My Password</a></p>
+    <p class="center small">No account? <a href="#" onclick="closeModal('loginModal');openRegister()">Sign Up</a></p>
+   
+  </div>
+</div>
 
-<section id="contact" class="section"><div class="wrap contact-grid"><div><h2>Contact Us</h2><p>📍 Pretoria, Gauteng, South Africa<br>📞 012 555 0142<br>✉️ info@wsd.co.za<br>🕐 Mon - Fri: 08:00 - 16:30</p></div>
-<div class="contact-form"><h3>Send us a message</h3><input placeholder="Your name"><input placeholder="Your email"><textarea placeholder="How can we help?"></textarea><button class="btn btn-primary" onclick="alert('Thank you! We will contact you within 24 hours.')">Send Message</button></div></div></section>
-<footer><div class="wrap">© 2026 Workplace Skills Development • Learn. Grow. Succeed.</div></footer>
+<!-- REGISTER MODAL -->
+<div id="registerModal" class="modal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal('registerModal')">×</button>
+    <h2>Join WebMax 🚀</h2>
+    <p class="muted">Apply in 2 minutes</p>
+    <label>Full Name</label><input id="regName" placeholder="e.g. Thandi Mokoena">
+    <label>Username</label><input id="regUsername" placeholder="e.g. thandi_m">
+    <label>Email</label><input id="regEmail" placeholder="you@email.com">
+    <label>I am a...</label><select id="regRole" onchange="toggleLearnerFields()"><option value="learner">Learner — I want to learn</option><option value="admin">Admin</option><option value="facility">Facilitator</option><option value="coordinator">Coordinator</option><option value="manager">Manager</option><option value="assessor">Assessor</option></select>
+    <label>Course I want</label><select id="regCourse"><option>SOFTWARE DEVELOPMENT</option><option>TECHNICAL SUPPORT</option><option>Computer Skills</option><option>Customer Service Excellence</option></select>
+    <label id="passLabel">Password</label><input id="regPass" type="password" placeholder="6+ characters">
+    <p id="learnerPassNote" class="muted small" style="display:none">As a Learner, you will create your password AFTER Admin accepts you.</p>
+    <p id="regError" class="err"></p>
+    <button id="regBtn" class="btn-primary full" onclick="doRegister()">Submit My Application →</button>
+  </div>
+</div>
 
-<div id="loginModal" class="modal"><div class="modal-box"><button class="close" onclick="closeModal('loginModal')">×</button>
-<h2>Welcome Back 👋</h2><p class="muted">Sign in according to your title / role</p>
-<label>Your Role</label><select id="loginRole"><option value="learner">Learner</option><option value="admin">Admin</option><option value="facility">Facilitator</option><option value="coordinator">Coordinator</option><option value="manager">Manager</option><option value="assessor">Assessor</option></select>
-<label>Email</label><input id="loginEmail" placeholder="e.g. learner@wsd.co.za" value="learner@wsd.co.za">
-<label>Password</label><input id="loginPass" type="password" value="123456">
-<button class="btn btn-primary full" onclick="doLogin()">Sign In →</button><p id="loginError" class="err"></p>
-<div class="demo-box"><b>Demo Accounts (password: 123456)</b><br>learner@wsd.co.za • admin@wsd.co.za • facility@wsd.co.za<br>coordinator@wsd.co.za • manager@wsd.co.za • assessor@wsd.co.za</div></div></div>
+<!-- DASHBOARD -->
+<div id="dashboard"><div id="dashContent"></div></div>
 
-<div id="registerModal" class="modal"><div class="modal-box"><button class="close" onclick="closeModal('registerModal')">×</button>
-<h2>Create Your Account ✨</h2>
-<label>Full Name</label><input id="regName" placeholder="Thandi Mokoena">
-<label>Email</label><input id="regEmail" placeholder="you@email.com">
-<label>Your Role / Title</label><select id="regRole"><option value="learner">Learner</option><option value="admin">Admin</option><option value="facility">Facilitator</option><option value="coordinator">Coordinator</option><option value="manager">Manager</option><option value="assessor">Assessor</option></select>
-<label>Password</label><input id="regPass" type="password" placeholder="Create password">
-<button class="btn btn-primary full" onclick="doRegister()">Create Account →</button><p id="regError" class="err"></p></div></div>
-
-<div id="dashboard" class="dashboard"><header class="dash-top"><div><b id="dashWelcome">Welcome</b><span id="dashRole"></span></div><button class="btn btn-ghost" onclick="logout()">Log Out</button></header>
-<div class="wrap"><div id="dashContent"></div></div></div>
-<script src="app.js"></script></body></html>
+<script src="app.js"></script>
+</body>
+</html>
